@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфолио | Мои проекты</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #333; color: #fff; padding: 1rem; text-align: center; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; background: #fff; border-radius: 8px; }
+        .project { border-bottom: 1px solid #ddd; padding: 10px 0; }
+        .project h3 { color: #007bff; }
+        .skills { display: flex; gap: 10px; flex-wrap: wrap; }
+        .tag { background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Имя Фамилия</h1>
+        <p>Специалист по ГИС и анализу данных</p>
+    </header>
+    <div class="container">
+        <h2>О себе</h2>
+        <p>Я занимаюсь обработкой пространственных данных и автоматизацией расчетов на Python.</p>
+        
+        <h2>Навыки</h2>
+        <div class="skills">
+            <span class="tag">Python</span>
+            <span class="tag">PostGIS</span>
+            <span class="tag">QGIS</span>
+            <span class="tag">Pandas</span>
+        </div>
+
+        <h2>Проекты</h2>
+        <div class="project">
+            <h3>Моделирование речных сетей</h3>
+            <p>Автоматическое выделение русел рек на основе ЦМР с использованием WhiteboxTools.</p>
+            <a href="#">Посмотреть код</a>
+        </div>
+    </div>
+</body>
+</html>
